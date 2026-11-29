@@ -20,6 +20,19 @@
 | [**License Plate Recognition & Parking System**](https://github.com/UBKc/plaka-okuma-otopark) | Detects and reads Turkish license plates, matches each car's entry and exit, and calculates parking time and fee. Compared 3 OCR engines; fast-plate-ocr read 100% of 50 real plates. | Python · YOLO · OpenCV · OCR |
 | [**Brain Tumor Detection on MRI**](https://github.com/UBKc/beyin-tumoru-tespiti) | YOLO11n trained on my own GPU with a patient-grouped split. On a held-out test set: mAP50 0.976, mAP50-95 0.708, 116 of 123 tumors found. A static INT8 ONNX version keeps accuracy at 3 MB and runs 2x faster on CPU. | YOLO11 · PyTorch · ONNX Runtime |
 | [**Crack Segmentation**](https://github.com/UBKc/catlak-segmentasyonu) | Pixel-level segmentation of concrete and wall cracks with YOLO11n-seg, trained on my own GPU (4,029 images). Test: pixel IoU 0.636, Dice 0.778, mask mAP50 0.591. Also estimates what share of the image is cracked. | YOLO11 · PyTorch · ONNX Runtime |
+| [**Industrial Anomaly Detection**](https://github.com/UBKc/endustriyel-anomali-tespiti) | PatchCore implemented from scratch and run on all 15 MVTec AD categories, trained on defect-free images only. Mean image AUROC 0.988, pixel AUROC 0.979, about 20 ms per image on a laptop GPU. | PyTorch · scikit-learn |
+
+### 🗣️ Natural Language Processing
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Turkish Sentiment Analysis**](https://github.com/UBKc/turkce-duygu-analizi) | TF-IDF + logistic regression versus BERTurk fine-tuned on my own GPU, on 300k+ Turkish reviews and tweets. With the same 120k examples, macro F1 goes from 0.895 to 0.924; biggest gain on imbalanced product reviews. Error analysis by source, negation and label noise. | PyTorch · Transformers · scikit-learn |
+
+### ⚡ Deployment & Optimization
+
+| Project | Description | Stack |
+|---|---|---|
+| [**GPU Acceleration & Demo**](https://github.com/UBKc/gpu-hizlandirma-ve-demo) | Benchmarked my detection and segmentation models on an RTX 3050 Ti: TensorRT FP16 is about 7x faster than PyTorch with no meaningful accuracy loss. Three models served in one Gradio app. | TensorRT · ONNX Runtime · Gradio |
 
 ### ♻️ Smart Recycling Bin
 
@@ -50,7 +63,7 @@
 | | |
 |---|---|
 | **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers |
-| **Deployment** | ONNX Runtime · INT8 quantization · Flask · Raspberry Pi |
+| **Deployment** | ONNX Runtime · TensorRT · INT8 quantization · Gradio · Flask · Raspberry Pi |
 | **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
 
