@@ -21,12 +21,21 @@
 | [**Brain Tumor Detection on MRI**](https://github.com/UBKc/beyin-tumoru-tespiti) | YOLO11n trained on my own GPU with a patient-grouped split. On a held-out test set: mAP50 0.976, mAP50-95 0.708, 116 of 123 tumors found. A static INT8 ONNX version keeps accuracy at 3 MB and runs 2x faster on CPU. | YOLO11 · PyTorch · ONNX Runtime |
 | [**Crack Segmentation**](https://github.com/UBKc/catlak-segmentasyonu) | Pixel-level segmentation of concrete and wall cracks with YOLO11n-seg, trained on my own GPU (4,029 images). Test: pixel IoU 0.636, Dice 0.778, mask mAP50 0.591. Also estimates what share of the image is cracked. | YOLO11 · PyTorch · ONNX Runtime |
 | [**Industrial Anomaly Detection**](https://github.com/UBKc/endustriyel-anomali-tespiti) | PatchCore implemented from scratch and run on all 15 MVTec AD categories, trained on defect-free images only. Mean image AUROC 0.988, pixel AUROC 0.979, about 20 ms per image on a laptop GPU. | PyTorch · scikit-learn |
+| [**Pneumonia Detection on Chest X-rays**](https://github.com/UBKc/zaturre-rontgen-siniflandirma) | ImageNet-pretrained ResNet18 fine-tuned on PneumoniaMNIST (224 px). Test AUROC 0.996; with a threshold chosen on the validation set, sensitivity 99.7% and specificity 88.5%. Temperature scaling, Grad-CAM and a second seed to show run-to-run variance. | PyTorch · torchvision · scikit-learn |
 
 ### 🗣️ Natural Language Processing
 
 | Project | Description | Stack |
 |---|---|---|
 | [**Turkish Sentiment Analysis**](https://github.com/UBKc/turkce-duygu-analizi) | TF-IDF + logistic regression versus BERTurk fine-tuned on my own GPU, on 300k+ Turkish reviews and tweets. With the same 120k examples, macro F1 goes from 0.895 to 0.924; biggest gain on imbalanced product reviews. Error analysis by source, negation and label noise. | PyTorch · Transformers · scikit-learn |
+| [**Turkish Named Entity Recognition**](https://github.com/UBKc/turkce-varlik-ismi-tanima) | Person / location / organization tagging on Turkish WikiANN: a hand-crafted feature CRF versus BERTurk fine-tuned on my own GPU. Entity F1 goes from 0.861 to 0.922; on names never seen in training from 0.753 to 0.866. | PyTorch · Transformers · sklearn-crfsuite |
+
+### 🎙️ Speech & Time Series
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Keyword Spotting**](https://github.com/UBKc/sesli-komut-tanima) | Recognizes 35 spoken words (Speech Commands v0.02) with a 245k-parameter CNN on log-mel features I compute myself. 96.3% test accuracy; the 0.96 MB ONNX model runs in about 0.34 ms per clip on a laptop CPU. | PyTorch · ONNX Runtime |
+| [**Electricity Consumption Forecasting**](https://github.com/UBKc/elektrik-tuketim-tahmini) | Day-ahead hourly forecasting for a single household: seasonal baselines vs LightGBM vs LSTM. The best baseline is hard to beat; LSTM lowers MAE from 0.430 to 0.399 kW, LightGBM has the lowest RMSE. | LightGBM · PyTorch · pandas |
 
 ### ⚡ Deployment & Optimization
 
@@ -62,7 +71,7 @@
 
 | | |
 |---|---|
-| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers |
+| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · LightGBM |
 | **Deployment** | ONNX Runtime · TensorRT · INT8 quantization · Gradio · Flask · Raspberry Pi |
 | **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
