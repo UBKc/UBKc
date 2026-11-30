@@ -29,6 +29,7 @@
 |---|---|---|
 | [**Turkish Sentiment Analysis**](https://github.com/UBKc/turkce-duygu-analizi) | TF-IDF + logistic regression versus BERTurk fine-tuned on my own GPU, on 300k+ Turkish reviews and tweets. With the same 120k examples, macro F1 goes from 0.895 to 0.924; biggest gain on imbalanced product reviews. Error analysis by source, negation and label noise. | PyTorch · Transformers · scikit-learn |
 | [**Turkish Named Entity Recognition**](https://github.com/UBKc/turkce-varlik-ismi-tanima) | Person / location / organization tagging on Turkish WikiANN: a hand-crafted feature CRF versus BERTurk fine-tuned on my own GPU. Entity F1 goes from 0.861 to 0.922; on names never seen in training from 0.753 to 0.866. | PyTorch · Transformers · sklearn-crfsuite |
+| [**Turkish Semantic Search (RAG Retrieval)**](https://github.com/UBKc/turkce-anlamsal-arama) | Finding the passage that answers a Turkish question (XQuAD-tr): BM25 vs multilingual-e5 embeddings, hybrid RRF and a cross-encoder reranker, plus e5 fine-tuned on my own GPU. Sentence-level Recall@1 goes from 0.598 (BM25) to 0.741 (e5-base) and 0.841 with reranking; the hybrid and fine-tuning did not help, and I report why. | PyTorch · Sentence Transformers · rank-bm25 |
 
 ### 🎙️ Speech & Time Series
 
@@ -71,7 +72,7 @@
 
 | | |
 |---|---|
-| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · LightGBM |
+| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · Sentence Transformers · LightGBM |
 | **Deployment** | ONNX Runtime · TensorRT · INT8 quantization · Gradio · Flask · Raspberry Pi |
 | **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
