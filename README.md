@@ -6,7 +6,7 @@
 - 🏆 TEKNOFEST 2025 finalist, **13th in Türkiye** with an AI-assisted skin condition pre-detection app
 - 💼 Computer vision intern at Ayvos (2026): people counting, pose estimation and retail video analytics
 - 🔭 Building AI systems that run outside the notebook: on mobile devices and embedded boards like Raspberry Pi
-- 🌱 Currently improving my skills in deep learning, model optimization and clean software engineering
+- 🌱 Currently improving my skills in deep learning, LLM fine-tuning, model optimization and clean software engineering
 
 ---
 
@@ -30,6 +30,7 @@
 | [**Turkish Sentiment Analysis**](https://github.com/UBKc/turkce-duygu-analizi) | TF-IDF + logistic regression versus BERTurk fine-tuned on my own GPU, on 300k+ Turkish reviews and tweets. With the same 120k examples, macro F1 goes from 0.895 to 0.924; biggest gain on imbalanced product reviews. Error analysis by source, negation and label noise. | PyTorch · Transformers · scikit-learn |
 | [**Turkish Named Entity Recognition**](https://github.com/UBKc/turkce-varlik-ismi-tanima) | Person / location / organization tagging on Turkish WikiANN: a hand-crafted feature CRF versus BERTurk fine-tuned on my own GPU. Entity F1 goes from 0.861 to 0.922; on names never seen in training from 0.753 to 0.866. | PyTorch · Transformers · sklearn-crfsuite |
 | [**Turkish Semantic Search (RAG Retrieval)**](https://github.com/UBKc/turkce-anlamsal-arama) | Finding the passage that answers a Turkish question (XQuAD-tr): BM25 vs multilingual-e5 embeddings, hybrid RRF and a cross-encoder reranker, plus e5 fine-tuned on my own GPU. Sentence-level Recall@1 goes from 0.598 (BM25) to 0.741 (e5-base) and 0.841 with reranking; the hybrid and fine-tuning did not help, and I report why. | PyTorch · Sentence Transformers · rank-bm25 |
+| [**Turkish RAG Question Answering with Small LLMs**](https://github.com/UBKc/turkce-llm-soru-cevap) | The answer-generation step of RAG: Qwen3 0.6B and 1.7B fine-tuned with LoRA / QLoRA on my 4 GB laptop GPU, compared with an extractive BERTurk baseline trained on the same data. With the correct paragraph, F1 rises from 0.28 (zero-shot) to 0.64 (1.7B QLoRA). I also measure hallucination when the paragraph does not contain the answer, and show that fine-tuning made the model answer more often with no context at all. | PyTorch · PEFT · bitsandbytes · Transformers |
 
 ### 🎙️ Speech & Time Series
 
@@ -72,8 +73,8 @@
 
 | | |
 |---|---|
-| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · Sentence Transformers · LightGBM |
-| **Deployment** | ONNX Runtime · TensorRT · INT8 quantization · Gradio · Flask · Raspberry Pi |
+| **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · Sentence Transformers · PEFT (LoRA / QLoRA) · LightGBM |
+| **Deployment** | ONNX Runtime · TensorRT · INT8 / 4-bit quantization · Gradio · Flask · Raspberry Pi |
 | **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
 
