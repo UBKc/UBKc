@@ -1,6 +1,6 @@
 # Hi, I'm Umut Boran Kaygün 👋
 
-4th-year computer engineering student from Türkiye, focused on **machine learning** and **computer vision**, and on bringing AI models onto real hardware.
+4th-year computer engineering student from Türkiye, focused on **machine learning**, **computer vision** and **NLP**, and on bringing AI models onto real hardware.
 
 - 🎓 Graduation project: **Dermatrix**, a skin disease pre-assessment system comparing 5 deep learning models
 - 🏆 TEKNOFEST 2025 finalist, **13th in Türkiye** with an AI-assisted skin condition pre-detection app
@@ -83,3 +83,4 @@
 ### 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umut-boran-kayg%C3%BCn-85a009164/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-9641-1967)
