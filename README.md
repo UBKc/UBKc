@@ -22,6 +22,7 @@
 | [**Crack Segmentation**](https://github.com/UBKc/catlak-segmentasyonu) | Pixel-level segmentation of concrete and wall cracks with YOLO11n-seg, trained on my own GPU (4,029 images). Test: pixel IoU 0.636, Dice 0.778, mask mAP50 0.591. Also estimates what share of the image is cracked. | YOLO11 · PyTorch · ONNX Runtime |
 | [**Industrial Anomaly Detection**](https://github.com/UBKc/endustriyel-anomali-tespiti) | PatchCore implemented from scratch and run on all 15 MVTec AD categories, trained on defect-free images only. Mean image AUROC 0.988, pixel AUROC 0.979, about 20 ms per image on a laptop GPU. | PyTorch · scikit-learn |
 | [**Pneumonia Detection on Chest X-rays**](https://github.com/UBKc/zaturre-rontgen-siniflandirma) | ImageNet-pretrained ResNet18 fine-tuned on PneumoniaMNIST (224 px). Test AUROC 0.996; with a threshold chosen on the validation set, sensitivity 99.7% and specificity 88.5%. Temperature scaling, Grad-CAM and a second seed to show run-to-run variance. | PyTorch · torchvision · scikit-learn |
+| [**Traffic Analysis System**](https://github.com/UBKc/trafik-analiz-sistemi) | End-to-end video pipeline on UA-DETRAC: YOLO11n fine-tuned on my own GPU (vehicle mAP50-95 0.561 → 0.604), BoT-SORT tracking (HOTA 68.1 on 40 test videos), line counting (1,627 vehicles counted vs 1,647 in the ground truth), homography speed estimation, wrong-way and red-light rules. Served with FastAPI and a Streamlit dashboard; the Docker image is built and tested in CI. | YOLO11 · BoT-SORT · FastAPI · Streamlit · Docker |
 
 ### 🗣️ Natural Language Processing
 
@@ -74,7 +75,7 @@
 | | |
 |---|---|
 | **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · Sentence Transformers · PEFT (LoRA / QLoRA) · LightGBM |
-| **Deployment** | ONNX Runtime · TensorRT · INT8 / 4-bit quantization · Gradio · Flask · Raspberry Pi |
+| **Deployment** | ONNX Runtime · TensorRT · INT8 / 4-bit quantization · FastAPI · Streamlit · Docker · Gradio · Flask · Raspberry Pi |
 | **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
 
