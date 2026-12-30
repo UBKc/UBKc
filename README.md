@@ -1,12 +1,19 @@
 # Hi, I'm Umut Boran Kaygün 👋
 
-4th-year computer engineering student from Türkiye, focused on **machine learning**, **computer vision** and **NLP**, and on bringing AI models onto real hardware.
+Computer engineering graduate (2026) from Türkiye, focused on **machine learning**, **computer vision** and **NLP**, and on bringing AI models onto real hardware.
 
-- 🎓 Graduation project: **Dermatrix**, a skin disease pre-assessment system comparing 5 deep learning models
+- 🎓 Graduation project (team of two): **Dermatrix**, a skin disease pre-assessment system comparing 5 deep learning models
 - 🏆 TEKNOFEST 2025 finalist, **13th in Türkiye** with an AI-assisted skin condition pre-detection app
 - 💼 Computer vision intern at Ayvos (2026): people counting, pose estimation and retail video analytics
-- 🔭 Building AI systems that run outside the notebook: on mobile devices and embedded boards like Raspberry Pi
+- 🔭 Building AI systems that run outside the notebook: APIs, Docker, ONNX / TensorRT, and embedded boards like Raspberry Pi
 - 🌱 Currently improving my skills in deep learning, LLM fine-tuning, model optimization and clean software engineering
+- 🔎 Looking for a computer engineering position
+
+**If you only look at three projects**
+
+- [Traffic Analysis System](https://github.com/UBKc/trafik-analiz-sistemi): detection, tracking, counting and an API, tested end to end in Docker
+- [Turkish RAG QA with Small LLMs](https://github.com/UBKc/turkce-llm-soru-cevap): LoRA / QLoRA fine-tuning on a 4 GB laptop GPU
+- [Dermatrix](https://github.com/UBKc/dermatrix): graduation project, 5 models compared on skin images
 
 ---
 
@@ -14,15 +21,15 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Dermatrix**](https://github.com/UBKc/dermatrix) | Graduation project: compared 5 deep learning models on 20,213 skin images (EfficientNetB0 best at 97.87%), validated with Friedman/Nemenyi tests, explained with Grad-CAM, and fused with a 12-question symptom survey. | TensorFlow · PyTorch · Flask |
+| [**Traffic Analysis System**](https://github.com/UBKc/trafik-analiz-sistemi) | End-to-end video pipeline on UA-DETRAC: YOLO11n fine-tuned on my own GPU (vehicle mAP50-95 0.561 → 0.604), BoT-SORT tracking (HOTA 68.1 on 40 test videos), line counting (1,627 vehicles counted vs 1,647 in the ground truth), homography speed estimation, wrong-way and red-light rules. Served with FastAPI and a Streamlit dashboard; the Docker image is built and tested in CI. | YOLO11 · BoT-SORT · FastAPI · Streamlit · Docker |
+| [**Dermatrix**](https://github.com/UBKc/dermatrix) | Graduation project: compared 5 deep learning models on 20,195 skin images (EfficientNetB0 best at 97.87%), validated with Friedman/Nemenyi tests, explained with Grad-CAM, and fused with a 12-question symptom survey. | TensorFlow · PyTorch · Flask |
 | [**Ayvos Internship – Retail Video Analytics**](https://github.com/UBKc/ayvos-staj-goruntu-isleme) | Computer vision internship code: people counting with tracking, pose-based standing / sitting / walking detection with duration logging, shop-window dwell time, checkout queue counting and table cleanliness monitoring. Faces are blurred in the checkout and table modules. | Python · YOLOv8 · OpenCV |
+| [**Brain Tumor Detection on MRI**](https://github.com/UBKc/beyin-tumoru-tespiti) | YOLO11n trained on my own GPU, with the validation split grouped by patient where the file names carry an ID. On a held-out test set: mAP50 0.976, mAP50-95 0.708, 116 of 123 tumors found. A static INT8 ONNX version keeps accuracy at 3 MB and runs 2x faster than PyTorch on CPU. | YOLO11 · PyTorch · ONNX Runtime |
+| [**Industrial Anomaly Detection**](https://github.com/UBKc/endustriyel-anomali-tespiti) | PatchCore implemented from scratch and run on all 15 MVTec AD categories, trained on defect-free images only. Mean image AUROC 0.988, pixel AUROC 0.979, about 20 ms per image on a laptop GPU. | PyTorch · scikit-learn |
 | [**BioPredict – DeriTanı**](https://github.com/UBKc/biopredict-deritani) | Detection of 4 skin conditions from images (TEKNOFEST 2025 finalist). I was responsible for the AI side: dataset preparation, labeling, training and validation. | Python · YOLO |
 | [**License Plate Recognition & Parking System**](https://github.com/UBKc/plaka-okuma-otopark) | Detects and reads Turkish license plates, matches each car's entry and exit, and calculates parking time and fee. Compared 3 OCR engines; fast-plate-ocr read all 50 real plate images correctly. | Python · YOLO · OpenCV · OCR |
-| [**Brain Tumor Detection on MRI**](https://github.com/UBKc/beyin-tumoru-tespiti) | YOLO11n trained on my own GPU, with the validation split grouped by patient where the file names carry an ID. On a held-out test set: mAP50 0.976, mAP50-95 0.708, 116 of 123 tumors found. A static INT8 ONNX version keeps accuracy at 3 MB and runs 2x faster than PyTorch on CPU. | YOLO11 · PyTorch · ONNX Runtime |
 | [**Crack Segmentation**](https://github.com/UBKc/catlak-segmentasyonu) | Pixel-level segmentation of concrete and wall cracks with YOLO11n-seg, trained on my own GPU (4,029 images). Test: pixel IoU 0.636, Dice 0.778, mask mAP50 0.591. Also estimates what share of the image is cracked. | YOLO11 · PyTorch · ONNX Runtime |
-| [**Industrial Anomaly Detection**](https://github.com/UBKc/endustriyel-anomali-tespiti) | PatchCore implemented from scratch and run on all 15 MVTec AD categories, trained on defect-free images only. Mean image AUROC 0.988, pixel AUROC 0.979, about 20 ms per image on a laptop GPU. | PyTorch · scikit-learn |
 | [**Pneumonia Detection on Chest X-rays**](https://github.com/UBKc/zaturre-rontgen-siniflandirma) | ImageNet-pretrained ResNet18 fine-tuned on PneumoniaMNIST (224 px). Test AUROC 0.996; with a threshold chosen on the validation set, sensitivity 99.7% and specificity 88.5%. Temperature scaling, Grad-CAM and a second seed to show run-to-run variance. | PyTorch · torchvision · scikit-learn |
-| [**Traffic Analysis System**](https://github.com/UBKc/trafik-analiz-sistemi) | End-to-end video pipeline on UA-DETRAC: YOLO11n fine-tuned on my own GPU (vehicle mAP50-95 0.561 → 0.604), BoT-SORT tracking (HOTA 68.1 on 40 test videos), line counting (1,627 vehicles counted vs 1,647 in the ground truth), homography speed estimation, wrong-way and red-light rules. Served with FastAPI and a Streamlit dashboard; the Docker image is built and tested in CI. | YOLO11 · BoT-SORT · FastAPI · Streamlit · Docker |
 
 ### 🗣️ Natural Language Processing
 
