@@ -51,7 +51,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | [**Smart Recycling Bin**](https://github.com/UBKc/akilli-atik-ayristirma) | Raspberry Pi system that classifies waste from a camera image and sorts it into 5 bins with two servo motors. Team project, I am the team captain. | Python · Raspberry Pi · Gemini API |
-| [**Waste Classification Model**](https://github.com/UBKc/atik-siniflandirma-modeli) | Offline model for the bin: YOLOv8n-cls fine-tuned on TrashNet, 89.97% test accuracy (91.56% on the bin's 5 compartments). A statically quantized INT8 ONNX version is 1.6 MB and 1.5x faster, at 86.81% (82.06% with default ONNX Runtime settings on my laptop CPU, which has no VNNI). | YOLOv8 · ONNX Runtime · scikit-learn |
+| [**Waste Classification Model**](https://github.com/UBKc/atik-siniflandirma-modeli) | Offline model for the bin: YOLOv8n-cls fine-tuned on TrashNet, 89.97% test accuracy (91.56% on the bin's 5 compartments). A statically quantized INT8 ONNX version is 1.6 MB and 1.5x faster, at 86.81% on the Xeon CPU it was measured on; on my Ryzen laptop the same file gives 82.06% with default ONNX Runtime settings. | YOLOv8 · ONNX Runtime · scikit-learn |
 | [**Zero-Shot Waste Classification with CLIP**](https://github.com/UBKc/clip-atik-siniflandirma) | How far can you get without training? CLIP zero-shot reaches 71.77%, a linear probe on CLIP features 89.45%, close to the fine-tuned YOLO. Turkish prompts collapse to 24%. | PyTorch · CLIP · scikit-learn |
 
 ### 📈 Optimization & Reinforcement Learning
