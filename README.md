@@ -52,6 +52,7 @@ Computer engineering graduate (2026) from Türkiye, focused on **machine learnin
 | Project | Description | Stack |
 |---|---|---|
 | [**GPU Acceleration & Demo**](https://github.com/UBKc/gpu-hizlandirma-ve-demo) | Benchmarked my detection and segmentation models on an RTX 3050 Ti: TensorRT FP16 is about 7x faster than PyTorch with no meaningful accuracy loss. Three models served in one Gradio app. | TensorRT · ONNX Runtime · Gradio |
+| [**Crack Detection in C++**](https://github.com/UBKc/catlak-tespiti-cpp) | Command-line program that runs my crack segmentation model without Python. On the 112 test images its masks are pixel-identical to the Ultralytics Python output. Model time is the same in both languages; end to end, C++ is about 8% faster. Built and tested on Windows and Ubuntu with GitHub Actions. | C++17 · ONNX Runtime · OpenCV · CMake |
 
 ### ♻️ Smart Recycling Bin
 
@@ -83,7 +84,7 @@ Computer engineering graduate (2026) from Türkiye, focused on **machine learnin
 |---|---|
 | **AI / ML** | Python · TensorFlow · Keras · PyTorch · scikit-learn · YOLO · OpenCV · CLIP · Hugging Face Transformers · Sentence Transformers · PEFT (LoRA / QLoRA) · LightGBM |
 | **Deployment** | ONNX Runtime · TensorRT · INT8 / 4-bit quantization · FastAPI · Streamlit · Docker · Gradio · Flask · Raspberry Pi |
-| **Languages** | Python · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
+| **Languages** | Python · C++ · Java · C# · C · SQL · MATLAB · JavaScript / TypeScript |
 | **Tools** | Git · Google Colab · VS Code · PyCharm · Android Studio · Microsoft SQL Server |
 
 ---
